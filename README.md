@@ -323,9 +323,3 @@ Distribuido bajo **MIT License**. Ver [`LICENSE`](LICENSE) para más informació
 *Proyecto construido para demostrar habilidades Senior en Data Engineering: pipelines ETL, calidad de datos, transformaciones de negocio y prácticas de producción.*
 
 ---
-
-<p align="center">
-  <sub>¿Te sirve este proyecto?</sub>
-  <br>
-  <a href="docs/diagrama_arquitectura.drawio"><strong>📐 Diagrama de arquitectura →</strong></a>
-</p>
