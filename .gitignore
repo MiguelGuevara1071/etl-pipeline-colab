@@ -47,3 +47,6 @@ colab_*
 htmlcov/
 .coverage
 coverage.xml
+
+# Docs
+docs/interview_guide.md

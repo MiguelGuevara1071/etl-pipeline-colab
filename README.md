@@ -98,7 +98,7 @@ etl-pipeline-colab/
 │   └── test_etl.py                 # Suite de 17 tests unitarios
 │
 ├── 📚 docs/
-│   └── interview_guide.md          # Guía para entrevistas técnicas
+│   └── diagrama_arquitectura.drawio   # Diagrama de arquitectura
 │
 ├── 🖼 images/                       # Diagramas e imágenes
 │
@@ -327,5 +327,5 @@ Distribuido bajo **MIT License**. Ver [`LICENSE`](LICENSE) para más informació
 <p align="center">
   <sub>¿Te sirve este proyecto?</sub>
   <br>
-  <a href="docs/interview_guide.md"><strong>📖 Guía para entrevistas técnicas →</strong></a>
+  <a href="docs/diagrama_arquitectura.drawio"><strong>📐 Diagrama de arquitectura →</strong></a>
 </p>
