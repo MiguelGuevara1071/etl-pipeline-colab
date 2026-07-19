@@ -1,0 +1,124 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="page0" name="Arquitectura ETL">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" parent="1" value="Arquitectura del Pipeline ETL" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontFamily=Helvetica;fontSize=24;fontColor=#2C3E50;fontStyle=1" vertex="1">
+          <mxGeometry x="300" y="10" width="600" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="l1bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EBF5FB;strokeColor=#2980B9;strokeWidth=2;dashed=1" vertex="1">
+          <mxGeometry x="20" y="60" width="1140" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="l1lb" parent="1" value="CAPA 1: INGESTION" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=#2980B9;fontStyle=1" vertex="1">
+          <mxGeometry x="20" y="40" width="1140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="csv" parent="1" value="&lt;b&gt;Fuente CSV&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#666;&quot;&gt;UCI Adult Dataset&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#7F8C8D;strokeWidth=2;shadow=1;fontSize=11;fontFamily=Helvetica;arcSize=10;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="50" y="90" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="ext" parent="1" value="&lt;b&gt;Extraccion&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#666;&quot;&gt;pd.read_csv()&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#999;&quot;&gt;Fallback: sintetico&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#2980B9;strokeWidth=2;shadow=1;fontSize=11;fontFamily=Helvetica;arcSize=10;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="240" y="90" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="a1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#2980B9" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="raw" parent="1" value="&lt;b&gt;Almacenamiento Raw&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#666;&quot;&gt;data/raw/&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F8F5;strokeColor=#1ABC9C;strokeWidth=2;shadow=1;fontSize=11;fontFamily=Helvetica;arcSize=10;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="430" y="90" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="a2" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#2980B9" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="l2bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF9E7;strokeColor=#F39C12;strokeWidth=2;dashed=1" vertex="1">
+          <mxGeometry x="20" y="190" width="1140" height="230" as="geometry"/>
+        </mxCell>
+        <mxCell id="l2lb" parent="1" value="CAPA 2: TRANSFORMACION" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=#F39C12;fontStyle=1" vertex="1">
+          <mxGeometry x="20" y="170" width="1140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="prof" parent="1" value="&lt;b&gt;Perfil de Datos&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#666;&quot;&gt;shape, info, describe&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#E67E22;strokeWidth=2;shadow=1;fontSize=11;fontFamily=Helvetica;arcSize=10;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="50" y="220" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="val" parent="1" value="&lt;b&gt;Validacion&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#666;&quot;&gt;nulos, duplicados,&lt;br&gt;outliers, tipos&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#E67E22;strokeWidth=2;shadow=1;fontSize=11;fontFamily=Helvetica;arcSize=10;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="240" y="220" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="a3" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#E67E22" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="cln" parent="1" value="&lt;b&gt;Limpieza&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#666;&quot;&gt;imputar, dedup,&lt;br&gt;cap, estandarizar&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#E67E22;strokeWidth=2;shadow=1;fontSize=11;fontFamily=Helvetica;arcSize=10;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="430" y="220" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="a4" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#E67E22" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="trf" parent="1" value="&lt;b&gt;Transformacion&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#666;&quot;&gt;features, encoding,&lt;br&gt;reglas de negocio&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#E67E22;strokeWidth=2;shadow=1;fontSize=11;fontFamily=Helvetica;arcSize=10;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="620" y="220" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="a5" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#E67E22" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="fe" parent="1" value="&lt;b&gt;Feature Engineering&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#666;&quot;&gt;grupos edad, horas, capital&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEF5E7;strokeColor=#F39C12;fontSize=10;fontFamily=Helvetica;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="610" y="300" width="150" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="enc" parent="1" value="&lt;b&gt;Codificacion&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#666;&quot;&gt;one-hot, ordinal&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEF5E7;strokeColor=#F39C12;fontSize=10;fontFamily=Helvetica;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="610" y="335" width="150" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="br" parent="1" value="&lt;b&gt;Reglas de Negocio&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#666;&quot;&gt;high-value, profesional, WLB&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEF5E7;strokeColor=#F39C12;fontSize=10;fontFamily=Helvetica;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="610" y="370" width="150" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="s1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=1;strokeColor=#F39C12;dashed=1" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="s2" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=1;strokeColor=#F39C12;dashed=1" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="s3" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=1;strokeColor=#F39C12;dashed=1" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="qs" parent="1" value="&lt;b&gt;Quality Score&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#666;&quot;&gt;0-100 con grado A-F&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEDEC;strokeColor=#E74C3C;strokeWidth=2;shadow=1;fontSize=11;fontFamily=Helvetica;arcSize=10;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="830" y="220" width="110" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="a6" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#E74C3C" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="l3bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F8F5;strokeColor=#1ABC9C;strokeWidth=2;dashed=1" vertex="1">
+          <mxGeometry x="20" y="450" width="1140" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="l3lb" parent="1" value="CAPA 3: CARGA Y ALMACENAMIENTO" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=#1ABC9C;fontStyle=1" vertex="1">
+          <mxGeometry x="20" y="430" width="1140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="pq" parent="1" value="&lt;b&gt;Exportacion Parquet&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#666;&quot;&gt;Snappy compression&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#27AE60;strokeWidth=2;shadow=1;fontSize=11;fontFamily=Helvetica;arcSize=10;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="240" y="500" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="a7" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#1ABC9C" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="cur" parent="1" value="&lt;b&gt;Dataset Curado&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#666;&quot;&gt;data/curated/&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#27AE60;strokeWidth=2;shadow=1;fontSize=11;fontFamily=Helvetica;arcSize=10;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="430" y="500" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="a8" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#27AE60" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="qr" parent="1" value="&lt;b&gt;Reporte de Calidad&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#666;&quot;&gt;data/quality_reports/&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#27AE60;strokeWidth=2;shadow=1;fontSize=11;fontFamily=Helvetica;arcSize=10;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="620" y="500" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="a9" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#27AE60;dashed=1" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ds" parent="1" value="&lt;b&gt;Downstream&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#666;&quot;&gt;BigQuery - PySpark - BI&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8DAEF;strokeColor=#8E44AD;strokeWidth=2;shadow=1;fontSize=11;fontFamily=Helvetica;arcSize=10;align=center;verticalAlign=middle" vertex="1">
+          <mxGeometry x="850" y="500" width="140" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="a10" parent="1" style="endArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#8E44AD;dashed=1" edge="1">
+          <mxGeometry width="50" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="tt" parent="1" value="&lt;span style=&quot;background-color:#E8F8F5;padding:4px 8px;border-radius:4px;font-size:10px;&quot;&gt;pandas&lt;/span&gt; &lt;span style=&quot;background-color:#E8F8F5;padding:4px 8px;border-radius:4px;font-size:10px;&quot;&gt;numpy&lt;/span&gt; &lt;span style=&quot;background-color:#E8F8F5;padding:4px 8px;border-radius:4px;font-size:10px;&quot;&gt;pyarrow&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11" vertex="1">
+          <mxGeometry x="300" y="565" width="250" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="gt" parent="1" value="&lt;span style=&quot;background-color:#E8DAEF;padding:4px 8px;border-radius:4px;font-size:10px;&quot;&gt;gcp&lt;/span&gt; &lt;span style=&quot;background-color:#E8DAEF;padding:4px 8px;border-radius:4px;font-size:10px;&quot;&gt;azure&lt;/span&gt; &lt;span style=&quot;background-color:#E8DAEF;padding:4px 8px;border-radius:4px;font-size:10px;&quot;&gt;bigquery&lt;/span&gt; &lt;span style=&quot;background-color:#E8DAEF;padding:4px 8px;border-radius:4px;font-size:10px;&quot;&gt;pyspark&lt;/span&gt; &lt;span style=&quot;background-color:#E8DAEF;padding:4px 8px;border-radius:4px;font-size:10px;&quot;&gt;airflow&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11" vertex="1">
+          <mxGeometry x="830" y="565" width="210" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="ft" parent="1" value="Generado con draw.io - Pipeline ETL con Python y Pandas" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=10;fontColor=#BDC3C7" vertex="1">
+          <mxGeometry x="300" y="630" width="600" height="20" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

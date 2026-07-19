@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.jupyter/
+
+# Data files
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/dataset_ejemplo.csv
+data/curated/*
+!data/curated/.gitkeep
+data/quality_reports/*
+!data/quality_reports/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment
+.env
+.env.local
+*.env
+
+# Colab
+colab_*
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
